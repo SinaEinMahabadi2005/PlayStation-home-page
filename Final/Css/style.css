@@ -1,0 +1,1219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  list-style: none;
+  text-decoration: none;
+}
+.black-nav {
+  display: flex;
+  justify-content: right;
+  background-color: black;
+  height: 35px;
+  max-width: 100vw;
+}
+.black-nav > h1 {
+  color: white;
+  padding-right: 1%;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+/* start header */
+nav {
+  max-width: 100vw;
+  position: sticky;
+  z-index: 1000;
+  left: 0;
+  right: 0;
+  top: 0;
+  padding: 0 1.5%;
+  background-color: white;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav > i {
+  font-size: 24px;
+  display: none !important;
+}
+
+nav > ul > li > img {
+  height: 30px;
+  width: 40px;
+}
+nav > ul {
+  display: flex;
+  gap: 40px;
+}
+nav > ul > li > a {
+  color: black;
+  font-weight: 50;
+  font-size: 18px;
+}
+nav > ul > li > a > span > i {
+  color: gray;
+  transform: translateY(4px);
+  padding-left: 3px;
+  font-size: 24px;
+  font-weight: 300;
+  transition: all 0.5s ease-in-out;
+}
+nav > ul > li > a {
+  transition: all 0.5s ease-in-out;
+}
+nav > ul > li:hover > a,
+nav > ul > li:hover > a > span > i {
+  color: #0748c0;
+}
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+nav > .buttons > button {
+  background-color: #2856ad;
+  color: white;
+  padding: 4px 12px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  float: right;
+  transition: all 0.3s ease-in-out;
+}
+nav > .buttons > button:hover {
+  background-color: #00328e;
+}
+.search {
+  display: flex;
+  border: solid 1px rgb(193, 193, 193);
+  padding: 8px 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.5s ease-in-out;
+}
+.search:hover {
+  border: solid 1px rgb(0, 0, 0);
+}
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  min-height: 21vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease-in-out;
+  background-color: white;
+}
+.dropdown-menu > div {
+  height: 160px;
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+}
+.dropdown-menu > div > img {
+  width: 50%;
+  height: 50%;
+}
+.dropdown-menu > div > p {
+  margin-top: 10px;
+  font-weight: 550;
+}
+.dropdown-menu > div:hover {
+  box-shadow: 5px 5px 7px 2px rgb(154, 154, 154);
+  border-radius: 5px;
+}
+nav > ul > li:hover > .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+.banner {
+  max-width: 100vw;
+  min-height: 75vh;
+  background-image: url("../assets/Media/banner.webp");
+  background-position: center;
+  object-fit: cover;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-left: 140px;
+  display: flex;
+  align-items: center;
+}
+.banner-text {
+  height: 35vh;
+  max-width: 100vw;
+}
+.banner-text > img {
+  height: 90px;
+  margin-bottom: 20px;
+}
+.first-text-banner {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.second-text-banner {
+  line-height: 30px;
+  color: white;
+  margin-bottom: 20px;
+}
+.button-border {
+  padding: 3px;
+  display: inline-block;
+  border-radius: 30px;
+  border: solid 2px transparent;
+  transition: all 0.3s;
+}
+.banner-text > .button-border > button {
+  background-color: rgb(214 61 0);
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  font-weight: 800;
+  font-size: 16px;
+  border-radius: 30px;
+}
+.banner-text > .button-border:hover {
+  border: solid 2px rgb(214 61 0);
+}
+/* end header */
+/* start banner card  */
+.banner-cards {
+  padding: 80px 140px;
+  min-height: 10vh;
+  max-width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+ 
+}
+.banner-card {
+  width: 20%;
+  height: 60%;
+  border-radius: 12px;
+  /* overflow: hidden; */
+  transition: all 0.3s;
+  opacity: 0.7;
+  
+}
+.banner-card > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+.banner-card:hover {
+  transform: translateY(-10px);
+  opacity: 1;
+}
+.click > img {
+  width: 98%;
+  height: 98%;
+  border-radius: 12px;
+}
+.click {
+  border: solid 3px #00328e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* end banner card  */
+/* start ps5 section  */
+.none-dis {
+  display: none !important;
+}
+.ps5-buy {
+  max-width: 100vw;
+  display: flex;
+  flex-direction: column;
+  padding: 0 60px;
+}
+.top {
+  min-height: 40vh;
+  display: flex;
+}
+.deatiles {
+  height: 100%;
+  width: 29%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-left: 64px;
+}
+.text-deatiels > .text-one {
+  color: black;
+  font-size: 48px;
+  margin-bottom: 48px;
+  font-weight: 100;
+}
+.text-deatiels > h5 {
+  color: #2856ad;
+  font-size: 24px;
+  font-weight: 100;
+  margin-bottom: 16px;
+  margin-top: 96px;
+}
+.text-two {
+  font-weight: 100;
+  color: gray;
+}
+.button-deatiles {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  justify-content: left;
+  align-items: center;
+  margin-top: 16px;
+}
+.button-deatiles > div > .first-button {
+  background-color: rgb(0 112 204);
+  border: none;
+  color: white;
+  padding: 12px 12px;
+  font-weight: 800;
+  border-radius: 30px;
+}
+.button-deatiles > div:first-child {
+  padding: 2px;
+  border: solid 2px transparent;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+.button-deatiles > div:first-child:hover {
+  border: solid 2px rgb(0 112 204);
+}
+
+.button-deatiles > div > .second-button {
+  background-color: rgb(213 59 0);
+  border: none;
+  color: white;
+  padding: 12px 12px;
+  font-weight: 800;
+  border-radius: 30px;
+}
+.button-deatiles > div:last-child {
+  padding: 2px;
+  border: solid 2px transparent;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+.button-deatiles > div:last-child:hover {
+  border: solid 2px rgb(213 59 0);
+}
+.ps5-photo {
+  height: 100%;
+  width: 69%;
+}
+.ps5-photo > img {
+  width: 100%;
+  height: 100%;
+}
+.bottom-ps5 {
+  height: 30vh;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+.bottom-ps5 > .buyps5-card {
+  width: 16%;
+  height: 70%;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 8px;
+}
+.bottom-ps5 > .buyps5-card > img {
+  width: 100%;
+  height: 80%;
+  border-radius: 20px;
+  box-shadow: 0 0 5px 1px rgb(209, 208, 208);
+  opacity: 0.7;
+  transition: all 0.3s;
+}
+.bottom-ps5 > .buyps5-card > img:hover {
+  transform: scale(1.05);
+  opacity: 1;
+}
+.bottom-ps5 > .buyps5-card > h5 {
+  text-align: center;
+  padding-top: 4px;
+  font-weight: 100;
+  opacity: 0.7;
+  font-size: 14px;
+}
+/* end ps5 section  */
+/* start games section */
+.games {
+  min-height: 100vh;
+  background-color: rgb(18 19 20);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.games > h5 {
+  color: white;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 100;
+  word-spacing: 4px;
+}
+.between-games {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  position: sticky;
+  top: 60px;
+  z-index: 999;
+}
+.between-games > div {
+  background-color: rgb(34, 31, 31);
+  display: flex;
+  border-radius: 30px;
+  transition: all 0.1s;
+}
+.between-games > div:hover {
+  box-shadow: 0 0 9px 3px black;
+}
+.between-games > div > p:first-child {
+  color: black;
+  background-color: white;
+  border-radius: 30px;
+  padding: 20px;
+  font-weight: 550;
+}
+.between-games > div > p:last-child {
+  color: white;
+  border-radius: 30px;
+  padding: 20px;
+  font-weight: 550;
+  transition: all 0.1s;
+}
+.between-games > div > p:last-child:hover {
+  color: #00a2ff;
+}
+.down-games {
+  margin-top: 48px;
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+.down-games > div {
+  /* background-color: red; */
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+}
+.down-games > div > img {
+  width: 100%;
+  height: 85%;
+  border-radius: 16px;
+  transition: all 0.3s;
+  opacity: 0.7;
+}
+.down-games > div > img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 9px 3px black;
+  opacity: 1;
+}
+.down-games > div > p {
+  color: white;
+  font-weight: 5;
+  font-size: 16px;
+  margin-top: 8px;
+}
+/* end games section */
+/* start plus section */
+.plus-text-nonone {
+  display: none;
+}
+.plus {
+  min-height: 90vh;
+  background-image: url("../assets/Media/play-play-play-ps-plus-background-desktop-01-ja-jp-03jul23.webp");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.plus > div > img {
+  width: 245px;
+  height: 64px;
+  margin-top: 100px;
+}
+.plus > h5 {
+  font-size: 40px;
+  font-weight: 100;
+  margin-top: 24px;
+}
+.plus > p {
+  opacity: 0.5;
+  margin-top: 24px;
+}
+.monkey {
+  width: 50%;
+  height: 67%;
+  background-image: url("../assets/Media/ps-plus-premium-image-block-desktop-01-09jan25$en.webp");
+  background-size: cover;
+  margin-top: 32px;
+  border-radius: 20px;
+  padding-left: 40px;
+}
+.monkey > h5 {
+  color: white;
+  font-weight: 50;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+.monkey > p {
+  color: white;
+  font-size: 14px;
+}
+.plus > .under {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 600;
+}
+.under > span {
+  color: #0748c0;
+}
+.plus > div > button {
+  background-color: rgb(0 112 204);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 40px;
+  font-weight: 800;
+}
+.btn-discover {
+  padding: 2px;
+  border: solid 2px transparent;
+  transition: all 0.1s;
+  border-radius: 40px;
+}
+.btn-discover:hover {
+  border: solid 2px rgb(0 112 204);
+}
+/* end plus section */
+/* start  30 th */
+.th30 {
+  min-height: 50vh;
+  background-image: url("../assets/Media/30th-anniversary-hub-background-desktop-04-en-02oct24.webp");
+  background-size: cover;
+  background-position: bottom;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.th30 > img {
+  width: 25%;
+  height: 50%;
+}
+.th-text > h5 {
+  font-size: 48px;
+  font-weight: 100;
+  margin-bottom: 24px;
+}
+.th-text > p {
+  font-size: 20px;
+  opacity: 0.7;
+  margin-bottom: 24px;
+}
+.thbtn {
+  display: flex;
+  gap: 10px;
+}
+.thbtn > div {
+  border: solid 2px transparent;
+  padding: 2px;
+  transition: all 0.3s ease-in-out;
+  border-radius: 40px;
+}
+.th-btn-one {
+  background-color: rgb(0 112 204);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 40px;
+  font-weight: 800;
+}
+.th-btn-two {
+  background-color: rgb(0 112 204);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 40px;
+  font-weight: 800;
+}
+.thbtn > div:hover {
+  border: solid 2px rgb(0 112 204);
+}
+/* end  30 th */
+/* start store section */
+.store {
+  height: 80vh;
+  padding: 40px 120px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+}
+.store > .store-text {
+  height: 90%;
+  width: 30%;
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.pic-store {
+  height: 90%;
+  width: 60%;
+  background-image: url("../assets/Media/ps-store-evergreen-image-block-01-en-09aug22.webp");
+  background-size: cover;
+  border-radius: 24px;
+  object-fit: cover;
+  transition: all 0.3s;
+  background-repeat: no-repeat;
+}
+.pic-store:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 30px gray;
+}
+.store-text > img {
+  width: 90%;
+  height: 15%;
+  margin-bottom: 24px;
+  transition: all 0.3s;
+}
+.store-text > img:hover {
+  transform: scale(1.1);
+}
+.store-text > h5 {
+  font-size: 48px;
+  font-weight: 100;
+  margin-bottom: 24px;
+}
+.store-text > p {
+  font-size: 18px;
+  opacity: 0.5;
+  margin-bottom: 24px;
+}
+.store-text > .see > div {
+  border: solid 2px transparent;
+  border-radius: 30px;
+  padding: 2px;
+  transition: all 0.3s;
+}
+.see {
+  display: flex;
+}
+.store-text > .see > div > button {
+  background-color: rgb(213 59 0);
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.store-text > .see > div:hover {
+  border: solid 2px rgb(213 59 0);
+}
+/* end store section */
+/* start latest news */
+.latest-news {
+  height: 90vh;
+  padding-top: 24px;
+}
+.latest-news > h6 {
+  font-weight: 100;
+  text-align: center;
+  font-size: 40px;
+}
+.latest-news-cards {
+  margin-top: 64px;
+  height: 70%;
+  /* background-color: black; */
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+.latest-news-cards > div {
+  width: 29%;
+  min-height: 100%;
+  /* background-color: firebrick; */
+  border-radius: 24px;
+  box-shadow: 0 0 11px 1px rgb(233, 232, 232);
+  overflow: hidden;
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  transition: all 0.2s;
+}
+.latest-news-cards > div > img {
+  width: 100%;
+  height: 55%;
+  border-radius: 24px;
+  box-shadow: 0 0 10px rgb(0, 0, 0);
+  margin-bottom: 24px;
+  transition: all 0.2s;
+}
+.latest-news-cards > div:hover {
+  box-shadow: 0 0 15px 3px rgb(204, 203, 203);
+}
+.latest-news-cards > div:hover > img {
+  box-shadow: 0 0 15px rgb(0, 0, 0);
+}
+.latest-news-cards > div > h4 {
+  font-size: 26px;
+  font-weight: 100;
+}
+.latest-news-cards > div > p {
+  opacity: 0.5;
+  margin-top: 10px;
+  margin-bottom: 24px;
+}
+.news-down {
+  display: flex;
+  gap: 10px;
+}
+.news-down > img {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+}
+.news-down-text > h6 {
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+.news-down-text > p {
+  font-size: 12px;
+}
+.news-down-text > h5 {
+  opacity: 0.5;
+  font-weight: 100;
+}
+/* end latest news */
+/* start social section */
+.social {
+  min-height: 40vh;
+  background-color: rgb(245 247 250);
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding-bottom: 20px;
+}
+.social > h6 {
+  font-size: 32px;
+  font-weight: 100;
+}
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.social-icon > img {
+  width: 5%;
+  transition: all 0.3s;
+}
+.social-icon > img:hover {
+  transform: scale(1.1);
+}
+/* end social section */
+/* start footer */
+.no-nono{
+  display: none !important;
+}
+footer {
+  max-width: 100vw;
+  background-color: #00439c;
+  min-height: 75vh;
+  padding: 20px 80px;
+}
+footer > .footer-title > img {
+  height: 70px;
+  margin-bottom: 20px;
+}
+footer > .footer-uls {
+  height: 50%;
+  border-top: solid 1px rgba(255, 255, 255, 0.2);
+  border-bottom: solid 1px rgba(255, 255, 255, 0.2);
+}
+.footer-uls {
+  display: flex;
+  padding-top: 20px;
+  gap: 125px;
+  padding-bottom: 20px;
+  flex-wrap: wrap;
+}
+.footer-uls > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footer-uls > ul > li {
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+}
+.footer-uls > ul > li > a {
+  color: white;
+  font-weight: 100;
+  font-size: 16px;
+  transition: all 0.1s;
+  border-bottom: solid 1px transparent;
+}
+.footer-uls > ul > li > div {
+  display: flex;
+  gap: 32px;
+}
+.footer-uls > ul > li > div > img {
+  width: 15%;
+  height: 15%px;
+  transition: all 0.1s;
+}
+.footer-uls > ul > li > div > img:hover {
+  opacity: 0.5;
+}
+.footer-uls > ul > li > a:hover {
+  opacity: 0.7;
+  border-bottom: solid 1px rgba(193, 189, 189, 0.2);
+}
+.footer-sony {
+  border-bottom: solid 1px rgba(255, 255, 255, 0.2);
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+.footer-sony > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.footer-sony > div > img {
+  width: 100px;
+  height: 100px;
+}
+.footer-sony > div > h5 {
+  color: white;
+  font-size: 22px;
+  font-weight: 100;
+}
+.footer-sony > p {
+  color: white;
+  font-weight: 100;
+  line-height: 24px;
+}
+.footer-sony > p > span {
+  border-bottom: solid 1px white;
+}
+.footer-sony > p > span:hover {
+  opacity: 0.7;
+}
+.footer-language {
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-language > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.footer-language > div > img {
+  width: 32px;
+  height: 32px;
+}
+.footer-language > div > h5 {
+  color: white;
+  font-weight: 100;
+  font-size: 16px;
+}
+.footer-language > div > h5 > span {
+  font-size: 16px;
+}
+.footer-language > h5 {
+  color: white;
+}
+.footer-language > h5 > span {
+  border-bottom: solid 1px transparent;
+}
+.footer-language > h5 > span:hover {
+  border-bottom: solid 1px white;
+  opacity: 0.7;
+}
+/* end footer */
+
+/* start dynamic and responsive */
+@media screen and (max-width: 1600px) {
+  nav > ul > li > a {
+    font-size: 14px;
+  }
+  nav > ul {
+    gap: 4px;
+  }
+  .search {
+    border: none;
+  }
+  .search > p {
+    display: none;
+  }
+  .search > i {
+    font-size: 24px;
+  }
+}
+@media screen and (max-width: 700px) {
+  .black-nav {
+    display: none;
+  }
+  .li-none {
+    display: none;
+  }
+  .logo-sonyb {
+    transform: translateX(40px);
+  }
+  nav > i {
+    display: inline-block !important;
+  }
+  .banner-card {
+    height: 80px;
+    width: 140px;
+  }
+  .banner-cards {
+    padding: 0;
+  }
+  .none-card-banner {
+    display: none;
+  }
+  .banner-card {
+    width: 25%;
+    height: 100%;
+  }
+}
+@media screen and (max-width: 1367px) {
+  .banner {
+    padding-left: 240px;
+  }
+  .banner-text > img {
+    height: 50px;
+    margin-bottom: 20px;
+  }
+  .first-text-banner {
+    font-size: 32px;
+  }
+  .second-text-banner {
+    font-size: 12px;
+  }
+  .banner-text > .button-border > button {
+    padding: 8px 12px;
+  }
+  .banner-card {
+    height: 50%;
+    width: 15%;
+  }
+  .none-ps5 {
+    display: none;
+  }
+  .bottom-ps5 > .buyps5-card {
+    width: 20%;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .banner {
+    padding: 0;
+    align-items: end;
+    justify-content: center;
+    background-position: left;
+    margin-bottom: 32px;
+  }
+  .banner-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .banner-text > img {
+    height: 80px;
+  }
+  .second-text-banner {
+    text-align: justify;
+  }
+  .banner-cards {
+    padding: 0;
+  }
+  .top {
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-deatiels > .text-one {
+    display: none;
+  }
+  .text-deatiels > .none-dis {
+    display: inline-block !important;
+    color: black;
+    font-size: 32px;
+    font-weight: 100;
+  }
+  .deatiles {
+    padding: 0;
+  }
+  .button-deatiles {
+    align-items: center;
+    justify-content: center;
+  }
+  .text-deatiels > h5 {
+    text-align: center;
+    margin-top: 16px;
+  }
+  .text-deatiels > p {
+    text-align: center;
+  }
+  .deatiles {
+    width: 80%;
+  }
+  .banner-cards {
+    margin-bottom: 32px;
+  }
+}
+@media screen and (max-width: 1221px) {
+  .ps5-buy {
+    padding: 0;
+  }
+}
+@media screen and (max-width: 767px) {
+  .down-games {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+}
+@media screen and (max-width: 520px) {
+  .games {
+    padding: 60px 4px;
+  }
+  .none-ps51 {
+    display: none;
+  }
+  .bottom-ps5 > .buyps5-card {
+    width: 30%;
+  }
+}
+@media screen and (max-width: 1133px) {
+  .plus-text-none {
+    display: none;
+  }
+  .plus-text-nonone {
+    display: inline-block;
+    text-align: center;
+  }
+  .monkey {
+    width: 60%;
+    height: 400px;
+    background-position: right;
+  }
+}
+@media screen and (max-width: 595px) {
+  .monkey > h5 {
+    font-size: 20px;
+  }
+  .monkey > p {
+    font-size: 12px;
+  }
+  .monkey {
+    background-position: center;
+  }
+}
+@media screen and (max-width: 477px) {
+  .plus > h5 {
+    font-size: 24px;
+  }
+  .plus > div > img {
+    width: 150px;
+    height: 64px;
+  }
+  .plus-text-nonone {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .th-text > p {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 747px) {
+  .th30 {
+    flex-direction: column;
+    padding-bottom: 40px;
+  }
+  .th-text > h5 {
+    text-align: center;
+  }
+  .th-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media screen and (max-width: 1481px) {
+  .store {
+    flex-direction: column;
+    height: 120vh;
+    align-items: start;
+  }
+  .pic-store {
+    width: 100%;
+    background-position: center;
+  }
+  .store > .store-text {
+    width: 80%;
+  }
+  .store-text > img {
+    width: 30%;
+  }
+}
+@media screen and (max-width: 813px) {
+  .store-text > img {
+    width: 50%;
+  }
+  .store {
+    padding: 0 10px;
+  }
+}
+@media screen and (max-width: 565px) {
+  .store {
+    align-items: center;
+  }
+  .store-text > img {
+    width: 70%;
+  }
+  .nono-red {
+    display: none !important;
+  }
+  .latest-news-cards > div {
+    width: 80% !important;
+  }
+  .social-icon > img {
+    width: 20% !important;
+  }
+  footer > .footer-title > img{
+    width: 250px;
+  }
+}
+@media screen and (max-width: 953px) {
+  .none-latest {
+    display: none !important;
+  }
+  .latest-news-cards > div {
+    width: 40%;
+  }
+}
+@media screen and (max-width: 441px){
+  .footer-uls{
+    gap: 60px;
+  }
+}
+@media screen and (max-width: 340px){
+    footer > .footer-title > img{
+    width: 180px;
+  }
+}
+@media screen and (max-width: 389px){
+  .banner-text > img{
+    height: 30px;
+  }
+  .social >h6{
+    font-size: 24px;
+  }
+  .footer-sony > div {
+    flex-direction: column;
+  }
+  .footer-sony > p{
+    align-items: center;
+  }
+}
+@media screen and (max-width: 535px){
+  .footer-uls{
+    gap: 60px;
+  }
+}
+@media screen and (max-width: 957px){
+  .footer-language{
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 400px){
+  .down-games{
+ grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 351px){
+.plus > div > img {
+  width: 100px;
+}
+.footer-language >p{
+  text-align: center;
+}
+}
+@media screen and (max-width: 417px){
+   .nono{
+    display: none;
+   }
+.bottom-ps5 > .buyps5-card {
+  width: 50%;
+}
+.btn-none{
+  display: none;
+}
+.logo-sonyb{
+  transform: translateX(-0px);
+}
+}
+@media screen and (max-width: 373px){
+  .first-text-banner{
+    font-size: 20px;
+  }
+  .second-text-banner{
+    font-size: 10px;
+  }
+}
+@media screen and (max-width: 541px){
+  .none-footer{
+    display: none !important;
+  }
+  .no-nono{
+    display: inline-block !important;
+    display: flex !important;
+  }
+  .no-nono > li{
+    opacity: .7;
+    transition: all .1s;
+  }
+   .no-nono > li:hover{
+    opacity: 1;
+   }
+}
+@media screen and (max-width: 370px){
+   div >.golden {
+width: 320px;
+  }
+}
+/* end dynamic and responsive */
